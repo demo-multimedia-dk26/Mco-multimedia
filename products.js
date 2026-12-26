@@ -1,5 +1,4 @@
-var PRODUCTS_SHEET_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTantvexY3XBmgnHGKGDDIi_k45T-nP1QAMETZdh1y8IUtOIJUWwrr_61bRtiE5f_x_62IR8dk4T5Me/pub?gid=0&single=true&output=csv";
-
+var PRODUCTS_SHEET_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vShAH6XfM11VQYVmH430dhjXzX1dYbt6DX-EYiGd25zgT8KaVqQKUtGMWxjhwB1iZ3ZBFeyak4vmQAv/pub?gid=0&single=true&output=csv"
 var REVIEWS_SHEET_URL = "";
 
 var PRODUCTS = [
