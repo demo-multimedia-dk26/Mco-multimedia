@@ -126,7 +126,7 @@
         '<a class="btn btn-orange btn-block" target="_blank" rel="noopener" href="' + wa(msg) + '">' +
         '<svg class="ic"><use href="#i-chat"/></svg>Commander</a></div>';
       grid.appendChild(el);
-  }
+  });
   if (window.PRODUCTS_SHEET_URL) {
     grid.innerHTML = '<p class="loading">Chargement du catalogue…</p>';
     loadSheet(window.PRODUCTS_SHEET_URL).then(function (rows) {
