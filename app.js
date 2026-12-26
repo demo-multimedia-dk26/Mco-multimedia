@@ -118,7 +118,7 @@
       var msg = "Bonjour Multimédia Distribution, je souhaite commander : " + p.name +
         (p.price ? " (" + fcfa(p.price) + ")" : "") + ". Merci de me confirmer la disponibilité.";
       el.innerHTML =
-        '<div class="pimg"><div class="ph" aria-hidden="true">' + (p.icon || "📦") + "</div>" + img +
+        ''<div class="pimg">' + img +'
         (p.tag ? '<span class="tag">' + esc(p.tag) + "</span>" : "") +
         (p.promo ? '<span class="promo">Promo</span>' : "") + "</div>" +
         '<div class="pbody"><h3>' + esc(p.name) + "</h3><p>" + esc(p.desc || "") + "</p>" +
