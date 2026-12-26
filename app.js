@@ -117,8 +117,8 @@
       if (p.price && p.old) priceHtml += "<s>" + fcfa(p.old) + "</s>";
       var msg = "Bonjour Multimédia Distribution, je souhaite commander : " + p.name +
         (p.price ? " (" + fcfa(p.price) + ")" : "") + ". Merci de me confirmer la disponibilité.";
-      el.innerHTML =
-        ''<div class="pimg">' + img +'
+     el.innerHTML =
+        '<div class="pimg">' + img +
         (p.tag ? '<span class="tag">' + esc(p.tag) + "</span>" : "") +
         (p.promo ? '<span class="promo">Promo</span>' : "") + "</div>" +
         '<div class="pbody"><h3>' + esc(p.name) + "</h3><p>" + esc(p.desc || "") + "</p>" +
@@ -126,7 +126,6 @@
         '<a class="btn btn-orange btn-block" target="_blank" rel="noopener" href="' + wa(msg) + '">' +
         '<svg class="ic"><use href="#i-chat"/></svg>Commander</a></div>';
       grid.appendChild(el);
-    });
   }
   if (window.PRODUCTS_SHEET_URL) {
     grid.innerHTML = '<p class="loading">Chargement du catalogue…</p>';
