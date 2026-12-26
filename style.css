@@ -246,3 +246,17 @@ dialog::backdrop{background:rgba(8,12,36,.6)}
 
 /* Message affiché pendant le chargement du catalogue */
 .loading{grid-column:1/-1;color:var(--muted);margin:0}
+
+.pcard .pimg img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 1 !important;
+  visibility: visible !important;
+  z-index: 1;
+}
+.pcard .pimg:has(img) .ph { visibility: hidden; }
+.pcard .pimg .tag,
+.pcard .pimg .promo { z-index: 2; }
